@@ -1,6 +1,7 @@
 {
-  "name": "ultimate-nextjs-course",
+  "name": "dev-flow",
   "version": "0.1.0",
+  "author":"Anamul",
   "private": true,
   "scripts": {
     "dev": "next dev --turbo",
@@ -37,7 +38,7 @@
     "eslint-plugin-tailwindcss": "^3.18.0",
     "lucide-react": "^0.474.0",
     "mongoose": "^8.9.5",
-    "next": "15.1.6",
+    "next": "^16.2.3",
     "next-auth": "^5.0.0-beta.25",
     "next-mdx-remote": "^5.0.0",
     "next-themes": "^0.4.4",
